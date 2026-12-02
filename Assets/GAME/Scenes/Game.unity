@@ -710,7 +710,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BuildManager
   _grid: {fileID: 1259022580}
-  _preview: {fileID: 0}
+  _preview: {fileID: 1564425400}
   _camera: {fileID: 961739752}
   _buildingsParent: {fileID: 1605945410}
   _prefab: {fileID: 266479501020364055, guid: c391d8559245039458f4e107e0f736ff, type: 3}

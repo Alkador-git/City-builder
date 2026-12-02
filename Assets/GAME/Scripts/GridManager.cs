@@ -55,6 +55,19 @@ public class GridManager : MonoBehaviour
     {
         _cells[cell.x, cell.y] = placedObject;
     }
+    // Renvoie l'objet de la case, ou null si la case est vide ou hors de la grille
+    public GameObject GetObject(Vector2Int cell)
+    {
+        if (!IsInside(cell))
+        {
+            return null;
+        }
+        return _cells[cell.x, cell.y];
+    }
+    public void RemoveObject(Vector2Int cell)
+    {
+        _cells[cell.x, cell.y] = null;
+    }
     // Dessine la grille dans la vue Scene (seulement dans l'éditeur, jamais dans le jeu)
     private void OnDrawGizmos()
     {
